@@ -1,0 +1,3 @@
+﻿method,feasible,objective,gap_percent,seconds
+HiGHS,True,5314.0,0,0.0006690000009257346
+cheapest_first,True,5736.0,7.941287165976665,2.540000423323363e-05

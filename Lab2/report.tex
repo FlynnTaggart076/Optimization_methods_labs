@@ -1,0 +1,128 @@
+% Compile with XeLaTeX or Tectonic after running main.py.
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage[russian]{babel}
+\usepackage[margin=22mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,graphicx,titlesec,caption,hyperref}
+\hypersetup{hidelinks,hypertexnames=false,pdftitle={Лабораторная работа № 2. Вариант 1},pdfauthor={Малышев Артём Вячеславович}}
+\titleformat{\section}{\normalfont\large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{13pt}{7pt}
+\titlespacing*{\subsection}{0pt}{9pt}{5pt}
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{1pt}
+\setlength{\emergencystretch}{1em}
+\linespread{1.02}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\clubpenalty=10000
+\widowpenalty=10000
+\raggedbottom
+\renewcommand{\arraystretch}{1.12}
+\captionsetup{font=small,labelsep=period}
+\input{outputs/numbers.tex}
+\begin{document}
+\begin{center}
+ {\large\bfseries Методы оптимизации}\\[5pt]
+ {\large\bfseries Лабораторная работа № 2. Вариант 1}\\[5pt]
+ {\bfseries Транспортная задача}\\[8pt]
+ Малышев Артём Вячеславович, Б24-517
+\end{center}
+
+\section{1. Данные и модель}
+Четыре склада снабжают шесть магазинов однородным грузом. Требуется
+удовлетворить суточный спрос с минимальными транспортными затратами.
+\[
+ N=11,\quad Q=1,\quad Y=26,\quad
+ V=1+(220\bmod20)=1,\quad \mathrm{seed}=10111.
+\]
+Данные генерируются NumPy PCG64 и сохраняются в \texttt{data.json}.
+Порядок независимых целочисленных выборок: спрос $[18,31)$, запасы
+$[35,55)$, тарифы $[20,91)$, ёмкости $[12,26)$; матрицы заполняются по строкам.
+
+Множества $I=\{1,\ldots,4\}$, $J=\{1,\ldots,6\}$ обозначают склады
+и магазины. Параметры $s_i,d_j,u_{ij}$ --- доступный запас, спрос
+и ёмкость маршрута, т/сутки; $c_{ij}$ --- тариф, сотен руб./т.
+В клетках таблицы указаны $c_{ij}/u_{ij}$.
+\input{outputs/input_table.tex}
+Переменная $x_{ij}\ge0$ --- перевозимый поток, т/сутки. Модель:
+\[
+ \begin{aligned}
+ \min\quad &C=\sum_{i\in I}\sum_{j\in J}c_{ij}x_{ij},
+       &&[C]=\text{сотен руб./сутки},\\
+ &\sum_jx_{ij}\le s_i &&(i\in I),\\
+ &\sum_ix_{ij}=d_j &&(j\in J),\\
+ &0\le x_{ij}\le u_{ij} &&(i\in I,j\in J).
+ \end{aligned}
+\]
+Неотгруженный остаток $r_i=s_i-\sum_jx_{ij}\ge0$ обеспечивает баланс склада
+$\sum_jx_{ij}+r_i=s_i$; фиктивный потребитель не требуется.
+Линейность основана на постоянных тарифах и делимости груза.
+
+\subsection{Решение и воспроизводимость}
+Расчёт выполнен HiGHS 1.16.0 через \texttt{highspy} на Python 3.13.14:
+двойственный симплекс, presolve включён, один поток;
+допуски прямой и двойственной допустимости $10^{-9}$.
+Модель содержит 24 переменные, 10 строк и 48 ненулевых элементов.
+Функции загрузки, построения, решения, проверки и отчётности разделены
+в \texttt{main.py}; запуск не изменяет сохранённые данные.
+
+\newpage
+\section{2. Оптимальный план и независимая проверка}
+Базовый статус \texttt{optimal}: минимум равен $C^*=\BaseCost$.
+В таблице приведены потоки, т/сутки.
+\input{outputs/flow_table.tex}
+Отдельная проверка NumPy по исходным данным пересчитывает 10 узловых
+балансов, неотрицательность, 24 верхние границы и стоимость.
+Максимальное нарушение и ошибка цели равны нулю при допуске $10^{-7}$.
+Проверяющая функция получает численный план и данные, без объекта солвера.
+
+\begin{center}
+\includegraphics[width=\textwidth]{outputs/network_base.pdf}
+\end{center}
+\noindent Красным выделены насыщенные маршруты; серым --- нулевые потоки.
+
+\newpage
+\section{3. Узкие места и двойственный сертификат}
+Двойственные переменные $a_i\le0$, $b_j\in\mathbb R$, $z_{ij}\le0$
+соответствуют запасам, спросу и ёмкостям. Двойственная задача:
+\[
+ \max D=\sum_i s_i a_i+\sum_jd_jb_j+\sum_{i,j}u_{ij}z_{ij},\qquad
+ a_i+b_j+z_{ij}\le c_{ij}.
+\]
+Получены $a=$\SupplyDual, $b=$\DemandDual. Ненулевые $z_{ij}$:
+\input{outputs/active_table.tex}
+Для остальных дуг $z_{ij}=0$. Подстановка даёт $D=\BaseCost=C^*$.
+Двойственная допустимость и дополняющая нежёсткость проверены с нулевой ошибкой;
+равенство целей подтверждает оптимальность.
+
+При сохранении базиса расширение маршрута на 1 т/сутки изменяет затраты
+на $z_{ij}$. Наибольшее снижение даёт \ChangedRoute: $z_{21}=-19$.
+Среди запасов максимальное снижение соответствует складу 1: $a_1=-25$.
+
+\section{4. Сценарные эксперименты}
+\input{outputs/scenario_table.tex}
+Дуга \ChangedRoute\ имеет максимальный абсолютный поток; равенства
+разрешаются по $(i,j)$. Её отказ повышает затраты на 606 из-за перераспределения груза.
+
+Снижение её ёмкости на 20\%, $\OldCapacity\to\NewCapacity$ т/сутки,
+увеличивает затраты на $95=(-19)(-5)$, что совпадает с прогнозом двойственной цены.
+
+Рост спроса несовместим: $\sum_j1{,}2d_j=\GrowthDemand>\SupplyTotal=\sum_i s_i$.
+Разрез между источником и складами имеет ёмкость $\SupplyTotal$, поэтому
+неудовлетворённый спрос не меньше $\Shortfall$ т/сутки.
+Для допустимых сценариев ошибки прямой и двойственной проверок равны нулю;
+для несовместимого проверено указанное неравенство.
+
+\section{5. Жадная эвристика и вывод}
+Эвристика сортирует дуги по $(c_{ij},i,j)$ и передаёт минимум остаточных
+запаса, спроса и ёмкости. На базовом входе план допустим:
+$C_{\mathrm{greedy}}=\GreedyCost$,
+$100(C_{\mathrm{greedy}}-C^*)/C^*=\GapPercent\%$.
+Время одного запуска: HiGHS --- \BaseMillis\ мс, эвристика --- \GreedyMillis\ мс.
+
+План покрывает спрос с остатком 6 т/сутки. При росте спроса нужны дополнительные
+запасы. Практическая реализация требует учёта грузоподъёмности машин,
+расписания рейсов и колебаний спроса.
+\end{document}

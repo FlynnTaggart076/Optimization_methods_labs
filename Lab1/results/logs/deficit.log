@@ -1,0 +1,21 @@
+LP has 4 rows; 5 cols; 18 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 6e+00]
+  Cost    [4e+01, 7e+01]
+  Bound   [2e+01, 5e+01]
+  RHS     [1e+02, 2e+02]
+Presolving model
+4 rows, 5 cols, 18 nonzeros 0s
+4 rows, 5 cols, 18 nonzeros 0s
+Presolve reductions: rows 4(-0); columns 5(-0); nonzeros 18(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0.0s
+          2     2.1185000000e+03 Pr: 0(0) 0.0s
+Model status        : Optimal
+Simplex   iterations: 2
+Objective value     :  2.1185000000e+03
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00

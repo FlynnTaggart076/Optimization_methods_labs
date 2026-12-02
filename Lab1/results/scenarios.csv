@@ -1,0 +1,4 @@
+﻿scenario,status,objective,change,shadow_prediction,prediction_error,iterations,seconds
+base,Optimal,2536.0,0.0,2536.0,0.0,3,0.00034070000401698053
+deficit,Optimal,2118.5,-417.5,2118.5,0.0,2,0.00017880000814329833
+stress,Optimal,1994.5,-541.5,2118.5,-124.0,2,0.0002038000093307346

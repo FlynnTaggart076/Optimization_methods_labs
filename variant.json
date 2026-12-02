@@ -1,0 +1,10 @@
+{
+  "N": 11,
+  "Q": 1,
+  "Y": 26,
+  "group": "B24-517",
+  "variant": 1,
+  "seed": 10111,
+  "variant_formula": "1 + ((17*N + 7*Q + Y) mod 20)",
+  "seed_formula": "10000 + 100*Q + N"
+}

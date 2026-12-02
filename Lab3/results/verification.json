@@ -1,0 +1,2526 @@
+{
+  "tolerance": 1e-07,
+  "scenarios": {
+    "base": {
+      "lp": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 3.552713678800501e-15,
+        "aggregate_big_m_max_excess": 3.552713678800501e-15,
+        "disaggregated_big_m_max_excess": 0.0,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.4901960784313725,
+        "objective_recomputed": 844.9575163398692,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          0.0,
+          -3.552713678800501e-15,
+          6.686274509803923,
+          16.31372549019608,
+          30.0,
+          24.0
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          -3.552713678800501e-15,
+          3.552713678800501e-15,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "mip": {
+        "demand_max_abs": 2.4868995751603507e-14,
+        "physical_capacity_max_excess": 1.7763568394002505e-14,
+        "aggregate_big_m_max_excess": 3.197442310920451e-14,
+        "disaggregated_big_m_max_excess": 3.197442310920451e-14,
+        "lower_bound_max_excess": 2.6556534749033753e-14,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.0,
+        "objective_recomputed": 899.3799999999998,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          -2.4868995751603507e-14,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          -1.7763568394002505e-14,
+          2.4868995751603507e-14,
+          18.999999999999975,
+          31.999999999999968,
+          2.0000000000000746,
+          24.0
+        ],
+        "aggregate_big_m_slacks": [
+          -1.7763568394002505e-14,
+          2.4868995751603507e-14,
+          18.999999999999975,
+          -3.197442310920451e-14,
+          2.0000000000000746,
+          -0.0
+        ]
+      },
+      "greedy": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 0.0,
+        "aggregate_big_m_max_excess": 0.0,
+        "disaggregated_big_m_max_excess": 0.0,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.0,
+        "objective_recomputed": 935.62,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          0.0,
+          0.0,
+          23.0,
+          0.0,
+          30.0,
+          24.0
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          0.0,
+          23.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "scarce": {
+      "lp": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 3.552713678800501e-15,
+        "aggregate_big_m_max_excess": 3.552713678800501e-15,
+        "disaggregated_big_m_max_excess": 0.0,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.05833333333333298,
+        "objective_recomputed": 928.43775,
+        "objective_abs_error": 1.1368683772161603e-13,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          0.0,
+          0.0,
+          -3.552713678800501e-15,
+          0.0,
+          22.60000000000001,
+          19.200000000000003
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          0.0,
+          -3.552713678800501e-15,
+          0.0,
+          0.0,
+          -0.0
+        ]
+      },
+      "mip": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 0.0,
+        "aggregate_big_m_max_excess": 0.0,
+        "disaggregated_big_m_max_excess": 0.0,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.0,
+        "objective_recomputed": 1061.578,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          21.6,
+          0.0,
+          1.0000000000000036,
+          0.0,
+          0.0,
+          19.200000000000003
+        ],
+        "aggregate_big_m_slacks": [
+          -0.0,
+          0.0,
+          1.0000000000000036,
+          0.0,
+          0.0,
+          -0.0
+        ]
+      },
+      "greedy": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 0.0,
+        "aggregate_big_m_max_excess": 0.0,
+        "disaggregated_big_m_max_excess": 0.0,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.0,
+        "objective_recomputed": 1133.444,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          0.0,
+          0.0,
+          18.400000000000002,
+          4.200000000000003,
+          0.0,
+          19.200000000000003
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          0.0,
+          18.400000000000002,
+          4.200000000000003,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "stress": {
+      "lp": {
+        "demand_max_abs": 1.7763568394002505e-15,
+        "physical_capacity_max_excess": 1.4210854715202004e-14,
+        "aggregate_big_m_max_excess": 1.4210854715202004e-14,
+        "disaggregated_big_m_max_excess": 1.0658141036401503e-14,
+        "lower_bound_max_excess": 1.0658141036401503e-14,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.11666666666666714,
+        "objective_recomputed": 1168.9008,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.7763568394002505e-15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          -1.4210854715202004e-14,
+          -3.552713678800501e-15,
+          -3.552713678800501e-15,
+          1.0658141036401503e-14,
+          2.800000000000015,
+          19.200000000000014
+        ],
+        "aggregate_big_m_slacks": [
+          -1.4210854715202004e-14,
+          -1.0658141036401503e-14,
+          -3.552713678800501e-15,
+          1.0658141036401503e-14,
+          3.552713678800501e-15,
+          1.0658141036401503e-14
+        ]
+      },
+      "mip": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 3.552713678800501e-15,
+        "aggregate_big_m_max_excess": 3.552713678800501e-15,
+        "disaggregated_big_m_max_excess": 0.0,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.0,
+        "objective_recomputed": 1187.476,
+        "objective_abs_error": 2.2737367544323206e-13,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          0.0,
+          0.0,
+          -3.552713678800501e-15,
+          2.8000000000000185,
+          0.0,
+          19.200000000000003
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          0.0,
+          -3.552713678800501e-15,
+          2.8000000000000185,
+          0.0,
+          -0.0
+        ]
+      },
+      "greedy": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 0.0,
+        "aggregate_big_m_max_excess": 0.0,
+        "disaggregated_big_m_max_excess": 0.0,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.0,
+        "objective_recomputed": 1274.076,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          0.0,
+          0.0,
+          2.800000000000015,
+          0.0,
+          0.0,
+          19.200000000000003
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          0.0,
+          2.800000000000015,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "formulations": {
+    "strong": {
+      "lp": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 3.552713678800501e-15,
+        "aggregate_big_m_max_excess": 3.552713678800501e-15,
+        "disaggregated_big_m_max_excess": 0.0,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.4901960784313725,
+        "objective_recomputed": 844.9575163398692,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          0.0,
+          -3.552713678800501e-15,
+          6.686274509803923,
+          16.31372549019608,
+          30.0,
+          24.0
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          -3.552713678800501e-15,
+          3.552713678800501e-15,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "mip": {
+        "demand_max_abs": 2.4868995751603507e-14,
+        "physical_capacity_max_excess": 1.7763568394002505e-14,
+        "aggregate_big_m_max_excess": 3.197442310920451e-14,
+        "disaggregated_big_m_max_excess": 3.197442310920451e-14,
+        "lower_bound_max_excess": 2.6556534749033753e-14,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.0,
+        "objective_recomputed": 899.3799999999998,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          -2.4868995751603507e-14,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          -1.7763568394002505e-14,
+          2.4868995751603507e-14,
+          18.999999999999975,
+          31.999999999999968,
+          2.0000000000000746,
+          24.0
+        ],
+        "aggregate_big_m_slacks": [
+          -1.7763568394002505e-14,
+          2.4868995751603507e-14,
+          18.999999999999975,
+          -3.197442310920451e-14,
+          2.0000000000000746,
+          -0.0
+        ]
+      }
+    },
+    "aggregate": {
+      "lp": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 0.0,
+        "aggregate_big_m_max_excess": 0.0,
+        "disaggregated_big_m_max_excess": 4.875,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.40625,
+        "objective_recomputed": 800.1210984848485,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          0.0,
+          0.0,
+          10.0,
+          13.0,
+          30.0,
+          24.0
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          -0.0
+        ]
+      },
+      "mip": {
+        "demand_max_abs": 5.684341886080802e-14,
+        "physical_capacity_max_excess": 6.394884621840902e-14,
+        "aggregate_big_m_max_excess": 6.394884621840902e-14,
+        "disaggregated_big_m_max_excess": 5.511351049506662e-14,
+        "lower_bound_max_excess": 5.511351049506662e-14,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 3.2419712055921544e-15,
+        "objective_recomputed": 899.3799999999993,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          -5.684341886080802e-14,
+          1.0658141036401503e-14,
+          0.0,
+          3.907985046680551e-14,
+          3.552713678800501e-15
+        ],
+        "capacity_slacks": [
+          -6.394884621840902e-14,
+          3.552713678800501e-15,
+          18.999999999999986,
+          32.00000000000006,
+          2.000000000000025,
+          24.0
+        ],
+        "aggregate_big_m_slacks": [
+          -6.394884621840902e-14,
+          3.552713678800501e-15,
+          18.999999999999986,
+          -4.862956808388232e-14,
+          2.000000000000025,
+          -0.0
+        ]
+      }
+    },
+    "large_m": {
+      "lp": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 0.0,
+        "aggregate_big_m_max_excess": 0.0,
+        "disaggregated_big_m_max_excess": 16.989296296296295,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.001,
+        "objective_recomputed": 402.90706565656563,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          10.0,
+          0.0,
+          19.0,
+          32.0,
+          9.0,
+          7.0
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mip": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 0.0,
+        "aggregate_big_m_max_excess": 0.0,
+        "disaggregated_big_m_max_excess": 0.0,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.0,
+        "objective_recomputed": 899.38,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          0.0,
+          0.0,
+          19.0,
+          32.0,
+          2.0,
+          24.0
+        ],
+        "aggregate_big_m_slacks": [
+          26973.0,
+          29970.0,
+          32986.0,
+          -0.0,
+          29972.0,
+          -0.0
+        ]
+      }
+    }
+  },
+  "scaling": {
+    "scale_10": {
+      "lp": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 0.0,
+        "aggregate_big_m_max_excess": 0.0,
+        "disaggregated_big_m_max_excess": 1.7763568394002505e-15,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.18749999999999978,
+        "objective_recomputed": 1499.1215178571429,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          5.999999999999993,
+          3.552713678800501e-15,
+          35.0,
+          0.0,
+          0.0,
+          38.0,
+          0.0,
+          0.0,
+          33.0,
+          23.0
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "mip": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 0.0,
+        "aggregate_big_m_max_excess": 0.0,
+        "disaggregated_big_m_max_excess": 0.0,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.0,
+        "objective_recomputed": 1504.71,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          0.0,
+          0.0,
+          35.0,
+          0.0,
+          1.0,
+          38.0,
+          0.0,
+          0.0,
+          33.0,
+          28.0
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          0.0,
+          -0.0,
+          0.0,
+          1.0,
+          -0.0,
+          0.0,
+          0.0,
+          -0.0,
+          -0.0
+        ]
+      },
+      "greedy": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 0.0,
+        "aggregate_big_m_max_excess": 0.0,
+        "disaggregated_big_m_max_excess": 0.0,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.0,
+        "objective_recomputed": 1686.35,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          0.0,
+          11.0,
+          35.0,
+          0.0,
+          18.0,
+          38.0,
+          0.0,
+          0.0,
+          33.0,
+          0.0
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          11.0,
+          0.0,
+          0.0,
+          18.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "scale_20": {
+      "lp": {
+        "demand_max_abs": 7.105427357601002e-15,
+        "physical_capacity_max_excess": 1.4210854715202004e-14,
+        "aggregate_big_m_max_excess": 3.552713678800501e-15,
+        "disaggregated_big_m_max_excess": 8.881784197001252e-16,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 4.440892098500626e-16,
+        "integrality_max_abs": 0.3356643356643365,
+        "objective_recomputed": 2734.2071328671327,
+        "objective_abs_error": 4.547473508864641e-13,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          7.105427357601002e-15,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          3.552713678800501e-15
+        ],
+        "capacity_slacks": [
+          -3.552713678800501e-15,
+          30.0,
+          29.0,
+          29.0,
+          0.0,
+          0.0,
+          26.0,
+          30.0,
+          0.0,
+          0.0,
+          8.727272727272748,
+          -1.4210854715202004e-14,
+          0.0,
+          23.272727272727256,
+          30.0,
+          31.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "aggregate_big_m_slacks": [
+          -3.552713678800501e-15,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mip": {
+        "demand_max_abs": 4.618527782440651e-14,
+        "physical_capacity_max_excess": 1.4210854715202004e-14,
+        "aggregate_big_m_max_excess": 1.4210854715202004e-14,
+        "disaggregated_big_m_max_excess": 3.019806626980426e-14,
+        "lower_bound_max_excess": 4.085620730620576e-14,
+        "upper_y_max_excess": 6.661338147750939e-16,
+        "integrality_max_abs": 6.661338147750939e-16,
+        "objective_recomputed": 2745.2499999999995,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          -4.618527782440651e-14,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          5.329070518200751e-15,
+          0.0,
+          3.552713678800501e-15,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -4.085620730620576e-14
+        ],
+        "capacity_slacks": [
+          -1.4210854715202004e-14,
+          30.0,
+          29.0,
+          29.0,
+          0.0,
+          -1.4210854715202004e-14,
+          26.0,
+          30.0,
+          0.0,
+          0.0,
+          3.552713678800501e-14,
+          2.842170943040401e-14,
+          3.907985046680551e-14,
+          32.0,
+          30.0,
+          31.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "aggregate_big_m_slacks": [
+          3.552713678800501e-15,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.0,
+          -1.4210854715202004e-14,
+          -0.0,
+          -0.0,
+          0.0,
+          0.0,
+          3.552713678800501e-14,
+          2.842170943040401e-14,
+          3.907985046680551e-14,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "greedy": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 0.0,
+        "aggregate_big_m_max_excess": 0.0,
+        "disaggregated_big_m_max_excess": 0.0,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.0,
+        "objective_recomputed": 2928.14,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          0.0,
+          30.0,
+          29.0,
+          29.0,
+          0.0,
+          29.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          26.0,
+          3.0,
+          0.0,
+          0.0,
+          30.0,
+          31.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          3.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "scale_40": {
+      "lp": {
+        "demand_max_abs": 4.973799150320701e-14,
+        "physical_capacity_max_excess": 7.105427357601002e-15,
+        "aggregate_big_m_max_excess": 2.7769350094842618e-14,
+        "disaggregated_big_m_max_excess": 2.7769350094842618e-14,
+        "lower_bound_max_excess": 1.5405953379265268e-14,
+        "upper_y_max_excess": 2.220446049250313e-16,
+        "integrality_max_abs": 0.2920300751879682,
+        "objective_recomputed": 4757.4284090225565,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          7.105427357601002e-15,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -2.6645352591003757e-15,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -2.1316282072803006e-14,
+          0.0,
+          0.0,
+          0.0,
+          -1.7763568394002505e-15,
+          -4.973799150320701e-14,
+          0.0,
+          0.0,
+          0.0,
+          -3.552713678800501e-15,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -2.6645352591003757e-15,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.842170943040401e-14,
+          0.0,
+          -1.7763568394002505e-15,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          3.552713678800501e-15,
+          0.0,
+          0.0,
+          1.5987211554602254e-14,
+          0.0,
+          -7.105427357601002e-15,
+          1.7763568394002505e-15,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          27.0,
+          24.0,
+          -3.552713678800501e-15,
+          31.0,
+          26.0,
+          31.0,
+          7.105427357601002e-15,
+          0.0,
+          34.0,
+          29.0,
+          6.7368421052631575,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          29.0,
+          7.439999999999955,
+          27.0,
+          0.0,
+          28.0,
+          0.0,
+          0.0,
+          19.82315789473689,
+          0.0,
+          24.0,
+          2.1316282072803006e-14,
+          27.99999999999997,
+          30.0,
+          -7.105427357601002e-15,
+          0.0,
+          0.0,
+          0.0,
+          27.0,
+          23.0,
+          3.907985046680551e-14,
+          32.0,
+          0.0
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          0.0,
+          -3.552713678800501e-15,
+          0.0,
+          0.0,
+          0.0,
+          7.105427357601002e-15,
+          0.0,
+          -0.0,
+          -0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          3.552713678800501e-15,
+          0.0,
+          0.0,
+          0.0,
+          -2.6146663024407958e-17,
+          2.1316282072803006e-14,
+          -2.7769350094842618e-14,
+          -0.0,
+          -7.105427357601002e-15,
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mip": {
+        "demand_max_abs": 2.7711166694643907e-13,
+        "physical_capacity_max_excess": 6.394884621840902e-14,
+        "aggregate_big_m_max_excess": 6.394884621840902e-14,
+        "disaggregated_big_m_max_excess": 4.286177147972217e-14,
+        "lower_bound_max_excess": 1.1368683772161603e-13,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.0,
+        "objective_recomputed": 4776.649999999999,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          -1.0480505352461478e-13,
+          -2.7711166694643907e-13,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -8.881784197001252e-14,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.7763568394002505e-15,
+          0.0,
+          0.0,
+          1.1191048088221578e-13,
+          9.237055564881302e-14,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0658141036401503e-14,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          8.526512829121202e-14,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          7.105427357601002e-15,
+          0.0,
+          -8.348877145181177e-14,
+          1.4210854715202004e-14,
+          0.0,
+          0.0,
+          7.815970093361102e-14,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.1191048088221578e-13,
+          -8.881784197001252e-14,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          27.0,
+          24.0,
+          0.0,
+          31.0,
+          26.0,
+          31.0,
+          -6.394884621840902e-14,
+          0.0,
+          34.0,
+          29.0,
+          0.9999999999999503,
+          7.105427357601002e-15,
+          0.0,
+          4.973799150320701e-14,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          29.0,
+          31.0,
+          27.0,
+          2.0000000000001847,
+          28.0,
+          3.552713678800501e-15,
+          0.0,
+          28.0,
+          0.0,
+          24.0,
+          5.3290705182007514e-14,
+          0.0,
+          30.0,
+          -2.1316282072803006e-14,
+          1.1368683772161603e-13,
+          0.0,
+          7.105427357601002e-15,
+          27.0,
+          23.0,
+          0.0,
+          32.0,
+          8.526512829121202e-14
+        ],
+        "aggregate_big_m_slacks": [
+          -0.0,
+          -0.0,
+          0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -6.394884621840902e-14,
+          0.0,
+          -0.0,
+          -0.0,
+          0.9999999999999503,
+          7.105427357601002e-15,
+          0.0,
+          4.973799150320701e-14,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          2.0000000000001847,
+          -0.0,
+          3.552713678800501e-15,
+          0.0,
+          -0.0,
+          0.0,
+          -0.0,
+          5.3290705182007514e-14,
+          0.0,
+          -0.0,
+          -2.1316282072803006e-14,
+          1.1368683772161603e-13,
+          0.0,
+          7.105427357601002e-15,
+          -0.0,
+          -0.0,
+          0.0,
+          -0.0,
+          8.526512829121202e-14
+        ]
+      },
+      "greedy": {
+        "demand_max_abs": 0.0,
+        "physical_capacity_max_excess": 0.0,
+        "aggregate_big_m_max_excess": 0.0,
+        "disaggregated_big_m_max_excess": 0.0,
+        "lower_bound_max_excess": 0.0,
+        "upper_y_max_excess": 0.0,
+        "integrality_max_abs": 0.0,
+        "objective_recomputed": 5458.110000000001,
+        "objective_abs_error": 0.0,
+        "tolerance": 1e-07,
+        "required_checks": [
+          "demand_max_abs",
+          "physical_capacity_max_excess",
+          "aggregate_big_m_max_excess",
+          "lower_bound_max_excess",
+          "upper_y_max_excess",
+          "objective_abs_error",
+          "disaggregated_big_m_max_excess",
+          "integrality_max_abs"
+        ],
+        "passed": true,
+        "demand_residuals": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capacity_slacks": [
+          27.0,
+          24.0,
+          0.0,
+          31.0,
+          26.0,
+          31.0,
+          0.0,
+          0.0,
+          34.0,
+          29.0,
+          32.0,
+          0.0,
+          0.0,
+          27.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          29.0,
+          0.0,
+          27.0,
+          13.0,
+          15.0,
+          23.0,
+          27.0,
+          28.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          31.0,
+          0.0,
+          0.0
+        ],
+        "aggregate_big_m_slacks": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          13.0,
+          15.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "enumeration": {
+    "total_sets": 64,
+    "feasible_sets": 22,
+    "best": {
+      "y": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "Optimal",
+      "objective": 899.38,
+      "checked": true
+    },
+    "sets": [
+      {
+        "y": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 1126.16,
+        "checked": true
+      },
+      {
+        "y": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 1103.25,
+        "checked": true
+      },
+      {
+        "y": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 996.53,
+        "checked": true
+      },
+      {
+        "y": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 996.63,
+        "checked": true
+      },
+      {
+        "y": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "status": "Optimal",
+        "objective": 1051.29,
+        "checked": true
+      },
+      {
+        "y": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 1162.97,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 1269.68,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 1057.47,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 1075.04,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "status": "Optimal",
+        "objective": 1029.01,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 1207.11,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 1024.35,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 1043.4,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "status": "Optimal",
+        "objective": 1006.1,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 1184.2,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "status": "infeasible: capacity sum",
+        "objective": null
+      },
+      {
+        "y": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 948.16,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "status": "Optimal",
+        "objective": 899.38,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 1079.44,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "status": "Optimal",
+        "objective": 899.48,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 1077.58,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "status": "Optimal",
+        "objective": 1066.3799999999999,
+        "checked": true
+      },
+      {
+        "y": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "status": "Optimal",
+        "objective": 1246.44,
+        "checked": true
+      }
+    ]
+  }
+}

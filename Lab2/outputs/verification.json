@@ -1,0 +1,1129 @@
+{
+  "base": {
+    "passed": true,
+    "primal": {
+      "passed": true,
+      "tolerance": 1e-07,
+      "max_bound_violation": 0.0,
+      "max_node_balance_error": 0.0,
+      "recomputed_objective": 5314.0,
+      "objective_error": 0.0,
+      "nodes": [
+        {
+          "node": "S1",
+          "available": 41.0,
+          "outflow": 41.0,
+          "remaining": 0.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "S2",
+          "available": 39.0,
+          "outflow": 39.0,
+          "remaining": 0.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "S3",
+          "available": 40.0,
+          "outflow": 40.0,
+          "remaining": 0.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "S4",
+          "available": 38.0,
+          "outflow": 32.0,
+          "remaining": 6.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M1",
+          "demand": 28.0,
+          "inflow": 28.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M2",
+          "demand": 24.0,
+          "inflow": 24.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M3",
+          "demand": 23.0,
+          "inflow": 23.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M4",
+          "demand": 30.0,
+          "inflow": 30.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M5",
+          "demand": 23.0,
+          "inflow": 23.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M6",
+          "demand": 24.0,
+          "inflow": 24.0,
+          "balance_error": 0.0
+        }
+      ],
+      "arcs": [
+        {
+          "from": "S1",
+          "to": "M1",
+          "flow": 2.0,
+          "capacity": 13.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M2",
+          "flow": 16.0,
+          "capacity": 16.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M3",
+          "flow": 0.0,
+          "capacity": 17.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M4",
+          "flow": 0.0,
+          "capacity": 14.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M5",
+          "flow": 23.0,
+          "capacity": 24.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M6",
+          "flow": 0.0,
+          "capacity": 22.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M1",
+          "flow": 25.0,
+          "capacity": 25.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M2",
+          "flow": 0.0,
+          "capacity": 23.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M3",
+          "flow": 13.0,
+          "capacity": 24.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M4",
+          "flow": 0.0,
+          "capacity": 17.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M5",
+          "flow": 0.0,
+          "capacity": 18.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M6",
+          "flow": 1.0,
+          "capacity": 16.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M1",
+          "flow": 1.0,
+          "capacity": 19.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M2",
+          "flow": 0.0,
+          "capacity": 17.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M3",
+          "flow": 8.0,
+          "capacity": 17.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M4",
+          "flow": 8.0,
+          "capacity": 24.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M5",
+          "flow": 0.0,
+          "capacity": 18.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M6",
+          "flow": 23.0,
+          "capacity": 23.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M1",
+          "flow": 0.0,
+          "capacity": 21.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M2",
+          "flow": 8.0,
+          "capacity": 20.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M3",
+          "flow": 2.0,
+          "capacity": 19.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M4",
+          "flow": 22.0,
+          "capacity": 22.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M5",
+          "flow": 0.0,
+          "capacity": 12.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M6",
+          "flow": 0.0,
+          "capacity": 14.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        }
+      ]
+    },
+    "dual": {
+      "passed": true,
+      "dual_objective": 5314.0,
+      "duality_gap": 0.0,
+      "max_dual_violation": 0.0,
+      "max_complementarity_error": 0.0
+    }
+  },
+  "failure": {
+    "passed": true,
+    "primal": {
+      "passed": true,
+      "tolerance": 1e-07,
+      "max_bound_violation": 0.0,
+      "max_node_balance_error": 0.0,
+      "recomputed_objective": 5920.0,
+      "objective_error": 0.0,
+      "nodes": [
+        {
+          "node": "S1",
+          "available": 41.0,
+          "outflow": 41.0,
+          "remaining": 0.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "S2",
+          "available": 39.0,
+          "outflow": 33.0,
+          "remaining": 6.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "S3",
+          "available": 40.0,
+          "outflow": 40.0,
+          "remaining": 0.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "S4",
+          "available": 38.0,
+          "outflow": 38.0,
+          "remaining": 0.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M1",
+          "demand": 28.0,
+          "inflow": 28.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M2",
+          "demand": 24.0,
+          "inflow": 24.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M3",
+          "demand": 23.0,
+          "inflow": 23.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M4",
+          "demand": 30.0,
+          "inflow": 30.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M5",
+          "demand": 23.0,
+          "inflow": 23.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M6",
+          "demand": 24.0,
+          "inflow": 24.0,
+          "balance_error": 0.0
+        }
+      ],
+      "arcs": [
+        {
+          "from": "S1",
+          "to": "M1",
+          "flow": 13.0,
+          "capacity": 13.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M2",
+          "flow": 8.0,
+          "capacity": 16.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M3",
+          "flow": 0.0,
+          "capacity": 17.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M4",
+          "flow": 0.0,
+          "capacity": 14.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M5",
+          "flow": 20.0,
+          "capacity": 24.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M6",
+          "flow": 0.0,
+          "capacity": 22.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M1",
+          "flow": 0.0,
+          "capacity": 0.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M2",
+          "flow": 0.0,
+          "capacity": 23.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M3",
+          "flow": 23.0,
+          "capacity": 24.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M4",
+          "flow": 0.0,
+          "capacity": 17.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M5",
+          "flow": 3.0,
+          "capacity": 18.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M6",
+          "flow": 7.0,
+          "capacity": 16.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M1",
+          "flow": 15.0,
+          "capacity": 19.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M2",
+          "flow": 0.0,
+          "capacity": 17.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M3",
+          "flow": 0.0,
+          "capacity": 17.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M4",
+          "flow": 8.0,
+          "capacity": 24.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M5",
+          "flow": 0.0,
+          "capacity": 18.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M6",
+          "flow": 17.0,
+          "capacity": 23.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M1",
+          "flow": 0.0,
+          "capacity": 21.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M2",
+          "flow": 16.0,
+          "capacity": 20.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M3",
+          "flow": 0.0,
+          "capacity": 19.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M4",
+          "flow": 22.0,
+          "capacity": 22.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M5",
+          "flow": 0.0,
+          "capacity": 12.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M6",
+          "flow": 0.0,
+          "capacity": 14.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        }
+      ]
+    },
+    "dual": {
+      "passed": true,
+      "dual_objective": 5920.0,
+      "duality_gap": 0.0,
+      "max_dual_violation": 0.0,
+      "max_complementarity_error": 0.0
+    }
+  },
+  "growth": {
+    "passed": true,
+    "cut_certificate": {
+      "shops": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "required": 182.39999999999998,
+      "cut_capacity": 158.0,
+      "warehouse_contributions": [
+        41.0,
+        39.0,
+        40.0,
+        38.0
+      ],
+      "deficit": 24.399999999999977,
+      "passed": true,
+      "meaning": "For this shop subset, required delivery exceeds the capacity of all possible incoming supply."
+    }
+  },
+  "overload": {
+    "passed": true,
+    "primal": {
+      "passed": true,
+      "tolerance": 1e-07,
+      "max_bound_violation": 0.0,
+      "max_node_balance_error": 0.0,
+      "recomputed_objective": 5409.0,
+      "objective_error": 0.0,
+      "nodes": [
+        {
+          "node": "S1",
+          "available": 41.0,
+          "outflow": 41.0,
+          "remaining": 0.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "S2",
+          "available": 39.0,
+          "outflow": 39.0,
+          "remaining": 0.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "S3",
+          "available": 40.0,
+          "outflow": 40.0,
+          "remaining": 0.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "S4",
+          "available": 38.0,
+          "outflow": 32.0,
+          "remaining": 6.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M1",
+          "demand": 28.0,
+          "inflow": 28.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M2",
+          "demand": 24.0,
+          "inflow": 24.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M3",
+          "demand": 23.0,
+          "inflow": 23.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M4",
+          "demand": 30.0,
+          "inflow": 30.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M5",
+          "demand": 23.0,
+          "inflow": 23.0,
+          "balance_error": 0.0
+        },
+        {
+          "node": "M6",
+          "demand": 24.0,
+          "inflow": 24.0,
+          "balance_error": 0.0
+        }
+      ],
+      "arcs": [
+        {
+          "from": "S1",
+          "to": "M1",
+          "flow": 2.0,
+          "capacity": 13.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M2",
+          "flow": 16.0,
+          "capacity": 16.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M3",
+          "flow": 0.0,
+          "capacity": 17.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M4",
+          "flow": 0.0,
+          "capacity": 14.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M5",
+          "flow": 23.0,
+          "capacity": 24.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S1",
+          "to": "M6",
+          "flow": 0.0,
+          "capacity": 22.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M1",
+          "flow": 20.0,
+          "capacity": 20.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M2",
+          "flow": 0.0,
+          "capacity": 23.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M3",
+          "flow": 18.0,
+          "capacity": 24.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M4",
+          "flow": 0.0,
+          "capacity": 17.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M5",
+          "flow": 0.0,
+          "capacity": 18.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S2",
+          "to": "M6",
+          "flow": 1.0,
+          "capacity": 16.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M1",
+          "flow": 6.0,
+          "capacity": 19.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M2",
+          "flow": 0.0,
+          "capacity": 17.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M3",
+          "flow": 3.0,
+          "capacity": 17.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M4",
+          "flow": 8.0,
+          "capacity": 24.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M5",
+          "flow": 0.0,
+          "capacity": 18.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S3",
+          "to": "M6",
+          "flow": 23.0,
+          "capacity": 23.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M1",
+          "flow": 0.0,
+          "capacity": 21.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M2",
+          "flow": 8.0,
+          "capacity": 20.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M3",
+          "flow": 2.0,
+          "capacity": 19.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M4",
+          "flow": 22.0,
+          "capacity": 22.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M5",
+          "flow": 0.0,
+          "capacity": 12.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        },
+        {
+          "from": "S4",
+          "to": "M6",
+          "flow": 0.0,
+          "capacity": 14.0,
+          "lower_violation": 0.0,
+          "upper_violation": 0.0
+        }
+      ]
+    },
+    "dual": {
+      "passed": true,
+      "dual_objective": 5409.0,
+      "duality_gap": 0.0,
+      "max_dual_violation": 0.0,
+      "max_complementarity_error": 0.0
+    }
+  },
+  "greedy": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "max_bound_violation": 0.0,
+    "max_node_balance_error": 0.0,
+    "recomputed_objective": 5736.0,
+    "objective_error": 0.0,
+    "nodes": [
+      {
+        "node": "S1",
+        "available": 41.0,
+        "outflow": 41.0,
+        "remaining": 0.0,
+        "balance_error": 0.0
+      },
+      {
+        "node": "S2",
+        "available": 39.0,
+        "outflow": 39.0,
+        "remaining": 0.0,
+        "balance_error": 0.0
+      },
+      {
+        "node": "S3",
+        "available": 40.0,
+        "outflow": 40.0,
+        "remaining": 0.0,
+        "balance_error": 0.0
+      },
+      {
+        "node": "S4",
+        "available": 38.0,
+        "outflow": 32.0,
+        "remaining": 6.0,
+        "balance_error": 0.0
+      },
+      {
+        "node": "M1",
+        "demand": 28.0,
+        "inflow": 28.0,
+        "balance_error": 0.0
+      },
+      {
+        "node": "M2",
+        "demand": 24.0,
+        "inflow": 24.0,
+        "balance_error": 0.0
+      },
+      {
+        "node": "M3",
+        "demand": 23.0,
+        "inflow": 23.0,
+        "balance_error": 0.0
+      },
+      {
+        "node": "M4",
+        "demand": 30.0,
+        "inflow": 30.0,
+        "balance_error": 0.0
+      },
+      {
+        "node": "M5",
+        "demand": 23.0,
+        "inflow": 23.0,
+        "balance_error": 0.0
+      },
+      {
+        "node": "M6",
+        "demand": 24.0,
+        "inflow": 24.0,
+        "balance_error": 0.0
+      }
+    ],
+    "arcs": [
+      {
+        "from": "S1",
+        "to": "M1",
+        "flow": 13.0,
+        "capacity": 13.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S1",
+        "to": "M2",
+        "flow": 16.0,
+        "capacity": 16.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S1",
+        "to": "M3",
+        "flow": 0.0,
+        "capacity": 17.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S1",
+        "to": "M4",
+        "flow": 0.0,
+        "capacity": 14.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S1",
+        "to": "M5",
+        "flow": 12.0,
+        "capacity": 24.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S1",
+        "to": "M6",
+        "flow": 0.0,
+        "capacity": 22.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S2",
+        "to": "M1",
+        "flow": 15.0,
+        "capacity": 25.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S2",
+        "to": "M2",
+        "flow": 0.0,
+        "capacity": 23.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S2",
+        "to": "M3",
+        "flow": 16.0,
+        "capacity": 24.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S2",
+        "to": "M4",
+        "flow": 0.0,
+        "capacity": 17.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S2",
+        "to": "M5",
+        "flow": 0.0,
+        "capacity": 18.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S2",
+        "to": "M6",
+        "flow": 8.0,
+        "capacity": 16.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S3",
+        "to": "M1",
+        "flow": 0.0,
+        "capacity": 19.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S3",
+        "to": "M2",
+        "flow": 0.0,
+        "capacity": 17.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S3",
+        "to": "M3",
+        "flow": 0.0,
+        "capacity": 17.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S3",
+        "to": "M4",
+        "flow": 24.0,
+        "capacity": 24.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S3",
+        "to": "M5",
+        "flow": 0.0,
+        "capacity": 18.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S3",
+        "to": "M6",
+        "flow": 16.0,
+        "capacity": 23.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S4",
+        "to": "M1",
+        "flow": 0.0,
+        "capacity": 21.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S4",
+        "to": "M2",
+        "flow": 8.0,
+        "capacity": 20.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S4",
+        "to": "M3",
+        "flow": 7.0,
+        "capacity": 19.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S4",
+        "to": "M4",
+        "flow": 6.0,
+        "capacity": 22.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S4",
+        "to": "M5",
+        "flow": 11.0,
+        "capacity": 12.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      },
+      {
+        "from": "S4",
+        "to": "M6",
+        "flow": 0.0,
+        "capacity": 14.0,
+        "lower_violation": 0.0,
+        "upper_violation": 0.0
+      }
+    ]
+  },
+  "all_passed": true
+}

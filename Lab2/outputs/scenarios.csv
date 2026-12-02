@@ -1,0 +1,5 @@
+﻿scenario,change,status,objective,change_vs_base,simplex_iterations,seconds,independent_check,max_balance_error,certified_shortfall
+base,Исходные условия,optimal,5314.0,0.0,12,0.0006690000009257346,True,0.0,0
+failure,Отказ S2->M1: capacity 25->0,optimal,5920.0,606.0,15,0.0004061999934492633,True,0.0,0
+growth,Спрос всех магазинов +20%,infeasible,,,12,0.00030359999800566584,True,,24.399999999999977
+overload,Ёмкость S2->M1 -20%: 25->20,optimal,5409.0,95.0,12,0.00032369999098591506,True,0.0,0

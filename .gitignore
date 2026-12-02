@@ -1,0 +1,16 @@
+.venv/
+HW-*/
+work/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+/.env
+/.env.*
+**/TOKEN.txt
+**/token.txt
+*.pem
+*.key
+/*.docx
+/tools/tectonic/

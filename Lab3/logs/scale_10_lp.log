@@ -1,0 +1,23 @@
+LP has 174 rows; 150 cols; 710 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 4e+01]
+  Cost    [1e+00, 2e+02]
+  Bound   [1e+00, 1e+00]
+  RHS     [8e+00, 4e+01]
+Presolving model
+174 rows, 150 cols, 710 nonzeros 0s
+Considering dependency of 14 equations in 140 variables with 154 nonzeros
+Dependent equations search removed 0 equations and 0 nonzeros
+174 rows, 150 cols, 710 nonzeros 0s
+Presolve reductions: rows 174(-0); columns 150(-0); nonzeros 710(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 14(202) 0.0s
+         63     1.4991215179e+03 Pr: 0(0) 0.0s
+Model status        : Optimal
+Simplex   iterations: 63
+Objective value     :  1.4991215179e+03
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00

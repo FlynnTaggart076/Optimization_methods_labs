@@ -1,0 +1,284 @@
+{
+  "base": {
+    "tolerance": 1e-07,
+    "usage": [
+      167.0,
+      115.5,
+      90.5,
+      195.0
+    ],
+    "slacks": {
+      "resources": [
+        0.0,
+        53.5,
+        98.5,
+        0.0
+      ],
+      "lower_bounds": [
+        0.0,
+        12.5,
+        0.0,
+        0.0,
+        39.0
+      ],
+      "upper_bounds": [
+        32.0,
+        26.5,
+        23.0,
+        37.0,
+        7.0
+      ]
+    },
+    "recalculated_objective": 2536.0,
+    "max_violation": 0.0,
+    "objective_error": 0.0,
+    "passed": true,
+    "duality": {
+      "y": [
+        12.5,
+        0.0,
+        0.0,
+        2.3000000000000007
+      ],
+      "z": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dual_slack": [
+        18.30000000000001,
+        0.0,
+        9.300000000000004,
+        16.200000000000003,
+        0.0
+      ],
+      "dual_objective": 2536.0,
+      "max_violation": 0.0,
+      "absolute_duality_gap": 0.0,
+      "max_complementarity_error": 0.0,
+      "passed": true
+    },
+    "vertex_check": {
+      "method": "NumPy enumeration of all 5-active-constraint systems",
+      "systems": 2002,
+      "feasible_bases": 28,
+      "objective": 2536.0,
+      "passed": true
+    }
+  },
+  "deficit": {
+    "tolerance": 1e-07,
+    "usage": [
+      133.6,
+      90.44999999999999,
+      82.15,
+      195.0
+    ],
+    "slacks": {
+      "resources": [
+        0.0,
+        78.55000000000001,
+        106.85,
+        0.0
+      ],
+      "lower_bounds": [
+        0.0,
+        4.149999999999999,
+        0.0,
+        0.0,
+        39.0
+      ],
+      "upper_bounds": [
+        32.0,
+        34.85,
+        23.0,
+        37.0,
+        7.0
+      ]
+    },
+    "recalculated_objective": 2118.5,
+    "max_violation": 0.0,
+    "objective_error": 0.0,
+    "passed": true,
+    "duality": {
+      "y": [
+        12.5,
+        0.0,
+        0.0,
+        2.2999999999999994
+      ],
+      "z": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dual_slack": [
+        18.299999999999997,
+        0.0,
+        9.299999999999997,
+        16.200000000000003,
+        0.0
+      ],
+      "dual_objective": 2118.5,
+      "max_violation": 0.0,
+      "absolute_duality_gap": 0.0,
+      "max_complementarity_error": 0.0,
+      "passed": true
+    },
+    "vertex_check": {
+      "method": "NumPy enumeration of all 5-active-constraint systems",
+      "systems": 2002,
+      "feasible_bases": 18,
+      "objective": 2118.5,
+      "passed": true
+    }
+  },
+  "stress": {
+    "tolerance": 1e-07,
+    "usage": [
+      133.6,
+      91.11666666666666,
+      92.15,
+      195.0
+    ],
+    "slacks": {
+      "resources": [
+        0.0,
+        77.88333333333334,
+        96.85,
+        0.0
+      ],
+      "lower_bounds": [
+        0.0,
+        6.149999999999999,
+        13.333333333333334,
+        0.0,
+        23.0
+      ],
+      "upper_bounds": [
+        32.0,
+        32.85,
+        9.666666666666666,
+        37.0,
+        0.0
+      ]
+    },
+    "recalculated_objective": 1994.5,
+    "max_violation": 0.0,
+    "objective_error": 0.0,
+    "passed": true,
+    "duality": {
+      "y": [
+        12.5,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "z": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.75
+      ],
+      "dual_slack": [
+        9.0,
+        0.0,
+        0.0,
+        10.0,
+        0.0
+      ],
+      "dual_objective": 1994.5,
+      "max_violation": 0.0,
+      "absolute_duality_gap": 0.0,
+      "max_complementarity_error": 0.0,
+      "passed": true
+    },
+    "vertex_check": {
+      "method": "NumPy enumeration of all 5-active-constraint systems",
+      "systems": 2002,
+      "feasible_bases": 22,
+      "objective": 1994.5000000000002,
+      "passed": true
+    }
+  },
+  "separate_dual": {
+    "tolerance": 1e-07,
+    "usage": [
+      -76.3,
+      -50.0,
+      -51.3,
+      -84.2,
+      -49.0
+    ],
+    "slacks": {
+      "resources": [
+        18.299999999999997,
+        0.0,
+        9.299999999999997,
+        16.200000000000003,
+        0.0
+      ],
+      "lower_bounds": [
+        12.5,
+        0.0,
+        0.0,
+        2.2999999999999994,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "upper_bounds": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "recalculated_objective": 2536.0,
+    "max_violation": 0.0,
+    "objective_error": 0.0,
+    "passed": true,
+    "certificate": {
+      "y": [
+        12.5,
+        0.0,
+        0.0,
+        2.2999999999999994
+      ],
+      "z": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dual_slack": [
+        18.299999999999997,
+        0.0,
+        9.299999999999997,
+        16.200000000000003,
+        0.0
+      ],
+      "dual_objective": 2536.0,
+      "max_violation": 0.0,
+      "absolute_duality_gap": 0.0,
+      "max_complementarity_error": 0.0,
+      "passed": true
+    }
+  },
+  "negative_control": {
+    "invalid_plan_rejected": true
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "python": "3.13.14",
+  "numpy": "2.5.5",
+  "highspy": "1.16.0",
+  "matplotlib": "3.11.2",
+  "solver_settings": {
+    "solver": "simplex",
+    "simplex_strategy": 1,
+    "presolve": "on",
+    "threads": 1,
+    "time_limit": 30,
+    "random_seed": 10111,
+    "solver_tolerance": 1e-09
+  },
+  "scenarios": [
+    {
+      "name": "base",
+      "status": "Optimal",
+      "interpretation": "Найден оптимум; допустимость и значение цели проверяются отдельно.",
+      "solver_version": "1.16.0",
+      "algorithm": "dual simplex",
+      "presolve": "on",
+      "iterations": 3,
+      "seconds": 0.00034070000401698053,
+      "log": "results\\logs\\base.log",
+      "x": [
+        0.0,
+        12.5,
+        0.0,
+        0.0,
+        39.0
+      ],
+      "objective": 2536.0,
+      "row_dual": [
+        12.5,
+        0.0,
+        0.0,
+        2.3000000000000007
+      ],
+      "reduced_cost": [
+        -18.30000000000001,
+        -0.0,
+        -9.300000000000004,
+        -16.200000000000003,
+        -0.0
+      ],
+      "capacity": [
+        167.0,
+        169.0,
+        189.0,
+        195.0
+      ],
+      "demand": [
+        32.0,
+        39.0,
+        23.0,
+        37.0,
+        46.0
+      ],
+      "shadow_prediction": 2536.0
+    },
+    {
+      "name": "deficit",
+      "status": "Optimal",
+      "interpretation": "Найден оптимум; допустимость и значение цели проверяются отдельно.",
+      "solver_version": "1.16.0",
+      "algorithm": "dual simplex",
+      "presolve": "on",
+      "iterations": 2,
+      "seconds": 0.00017880000814329833,
+      "log": "results\\logs\\deficit.log",
+      "x": [
+        0.0,
+        4.149999999999999,
+        0.0,
+        0.0,
+        39.0
+      ],
+      "objective": 2118.5,
+      "row_dual": [
+        12.5,
+        0.0,
+        0.0,
+        2.2999999999999994
+      ],
+      "reduced_cost": [
+        -18.299999999999997,
+        -0.0,
+        -9.299999999999997,
+        -16.200000000000003,
+        -0.0
+      ],
+      "capacity": [
+        133.6,
+        169.0,
+        189.0,
+        195.0
+      ],
+      "demand": [
+        32.0,
+        39.0,
+        23.0,
+        37.0,
+        46.0
+      ],
+      "shadow_prediction": 2118.5
+    },
+    {
+      "name": "stress",
+      "status": "Optimal",
+      "interpretation": "Найден оптимум; допустимость и значение цели проверяются отдельно.",
+      "solver_version": "1.16.0",
+      "algorithm": "dual simplex",
+      "presolve": "on",
+      "iterations": 2,
+      "seconds": 0.0002038000093307346,
+      "log": "results\\logs\\stress.log",
+      "x": [
+        0.0,
+        6.149999999999999,
+        13.333333333333334,
+        0.0,
+        23.0
+      ],
+      "objective": 1994.5,
+      "row_dual": [
+        12.5,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "reduced_cost": [
+        -9.0,
+        -0.0,
+        -0.0,
+        -10.0,
+        7.75
+      ],
+      "capacity": [
+        133.6,
+        169.0,
+        189.0,
+        195.0
+      ],
+      "demand": [
+        32.0,
+        39.0,
+        23.0,
+        37.0,
+        23.0
+      ],
+      "shadow_prediction": 2118.5
+    }
+  ],
+  "separate_dual_solve": {
+    "name": "star_dual",
+    "status": "Optimal",
+    "interpretation": "Найден оптимум; допустимость и значение цели проверяются отдельно.",
+    "solver_version": "1.16.0",
+    "algorithm": "dual simplex",
+    "presolve": "on",
+    "iterations": 4,
+    "seconds": 0.0002094000083161518,
+    "log": "results\\logs\\star_dual.log",
+    "x": [
+      12.5,
+      0.0,
+      0.0,
+      2.2999999999999994,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "objective": 2536.0,
+    "row_dual": [
+      -0.0,
+      -12.499999999999998,
+      -0.0,
+      -0.0,
+      -39.0
+    ],
+    "reduced_cost": [
+      0.0,
+      53.5,
+      98.5,
+      0.0,
+      32.0,
+      26.5,
+      23.0,
+      37.0,
+      7.0
+    ]
+  }
+}
